@@ -1,0 +1,133 @@
+.game-info {
+  background: #2a2a2a;
+  border: 2px solid #667eea;
+  border-radius: 8px;
+  padding: 20px;
+  color: #fff;
+  font-family: 'Arial', sans-serif;
+}
+
+.info-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #667eea;
+  padding-bottom: 15px;
+}
+
+.info-header h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #fff;
+}
+
+.turn-indicator {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.turn-indicator.player {
+  background: rgba(102, 126, 234, 0.3);
+  border: 2px solid #667eea;
+  color: #667eea;
+}
+
+.turn-indicator.enemy {
+  background: rgba(245, 87, 108, 0.3);
+  border: 2px solid #f5576c;
+  color: #f5576c;
+}
+
+.info-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-block {
+  background: #1a1a1a;
+  padding: 15px;
+  border-radius: 4px;
+  text-align: center;
+  border: 1px solid #444;
+}
+
+.stat-label {
+  display: block;
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.stat-value {
+  display: block;
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.stat-value.player {
+  color: #667eea;
+}
+
+.stat-value.enemy {
+  color: #f5576c;
+}
+
+.game-over {
+  background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+  border: 2px solid #666;
+}
+
+.game-over.victory {
+  border-color: #4caf50;
+  background: rgba(76, 175, 80, 0.1);
+}
+
+.game-over.defeat {
+  border-color: #f5576c;
+  background: rgba(245, 87, 108, 0.1);
+}
+
+.game-over h3 {
+  margin: 0 0 10px 0;
+  font-size: 24px;
+}
+
+.game-over p {
+  margin: 0;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.message-log {
+  background: #1a1a1a;
+  border-left: 4px solid #667eea;
+  padding: 15px;
+  border-radius: 4px;
+}
+
+.message-log h4 {
+  margin: 0 0 10px 0;
+  font-size: 12px;
+  color: #aaa;
+  text-transform: uppercase;
+}
+
+.message-log p {
+  margin: 0;
+  font-size: 13px;
+  color: #fff;
+  word-wrap: break-word;
+}
